@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { Leaf, Zap, Anchor, Car, Phone, Sparkles, ChevronRight } from 'lucide-react';
 import InteractiveServices from './components/InteractiveServices';
 import QuoteModal from './components/QuoteModal';
+import Reviews from './components/Reviews';
 
 export default function Home() {
   const [isQuoteOpen, setIsQuoteOpen] = useState(false);
@@ -45,6 +46,7 @@ export default function Home() {
           
           <nav className="hidden md:flex gap-8 text-sm font-semibold text-slate-700">
             <a href="#services" className="hover:text-emerald-700 transition-colors">Services</a>
+            <a href="#reviews" className="hover:text-emerald-700 transition-colors">Reviews</a>
             <a href="#maintenance" className="hover:text-emerald-700 transition-colors">Maintenance</a>
             <a href="#about" className="hover:text-emerald-700 transition-colors">Quality</a>
             <a href="#contact" className="hover:text-emerald-700 transition-colors">Contact</a>
@@ -129,6 +131,9 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* Google Reviews Slider */}
+      <Reviews />
 
       {/* Monthly Maintenance Section */}
       <section id="maintenance" className="py-16 sm:py-24 relative max-w-7xl mx-auto px-4 sm:px-6">
